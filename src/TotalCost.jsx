@@ -12,12 +12,11 @@ const TotalCost = ({ totalCosts, ItemsDisplay }) => {
         </div>
         <div>
           <h2 id="pre_fee_cost_display" className="price">
-           
+            ${totalCosts.venue + totalCosts.av + totalCosts.meals}
           </h2>
-         
-            <div>
-             
-            </div>
+          <div className="render_items">
+            <ItemsDisplay />
+          </div>
         </div>
       </div>
     </div>
